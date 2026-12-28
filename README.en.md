@@ -1,34 +1,59 @@
-# KEE Agent · Ken Evidence Engineering
-> **Get it right. Keep it lean. Prove it.** 🚀
+# Ken Evidence Engineering (KEE)
 
-[Tiếng Việt](README.md) · [Installation](docs/INSTALL.md) · [16 principles](skills/ken-evidence-engineering/references/PRINCIPLES.md) · [Benchmark](docs/BENCHMARK.md)
+**Author:** Sơn Văn  
+**Alias:** Ken
 
-![KEE Agent](assets/hero.svg)
+[Tiếng Việt](README.md) · [Install](docs/INSTALL.md) · [16 principles](skills/ken-evidence-engineering/references/PRINCIPLES.md) · [Benchmark](docs/BENCHMARK.md)
 
-KEE Agent is an independent agent skill developed by **Ken**, not a new AI model or computer-control product. It turns a task into acceptance criteria, limited changes, adversarial checks and evidence-based handoff.
+KEE was created to help AI agents stay focused on an actual task, change only what matters, avoid endless retries and demonstrate what really works. The 16 principles cover coding, research, testing, automation and coordination.
 
-## What it helps with
-- **Coding:** small diffs, explicit invariants, defensive inputs, compatibility and idempotency.
-- **Work:** acceptance contracts, bounded iteration, independent delegation, clear blockers and evidence.
-- **Efficiency:** compact core instructions, optional references, controlled token and latency measurement.
-- **Security:** user-controlled authority and stop, permission checks, safe handling of data and secrets.
-- **Learning:** scoped validated lessons, not automatic memory synchronization or model training.
-- **Quality:** distinguish a passing build, unit test, integration test and live behavior.
+KEE is not a model. It is a method for guiding an AI. Install it as an Agent Skill or make it part of your project's standing Markdown instructions.
 
-![Workflow](assets/workflow.svg)
+## Evidence, not promises
 
-## Observed results
-![Benchmark](assets/benchmark.svg)
+One real Codex comparison, same task and model, 35 independent checks. This is a real terminal frame; identification hashes are hidden.
 
-A single controlled Codex run: both versions passed 35/35 independent tests; KEE used 110,408 total tokens versus 217,931 (−49.34%, including cached input) and 39.031s versus 47.094s (−17.12%). The old rules produced 86 lines versus 90. On the prior Claude comparison with Lauren Tan's summarized method both passed 24/24; in a separate Dot old/new trial both passed 35/35. These are limited tests, not universal claims. [Full breakdown and replication guide](docs/BENCHMARK.md).
+![Real Codex test output](assets/demo.gif)
 
-![Video preview](assets/preview.jpg)
+[Watch or download the 20-second screen-recording excerpt](https://raw.githubusercontent.com/makadino97-sketch/ken-evidence-skill/main/assets/ken-comparison.mp4). The first section shows execution; the end holds the actual final output. No AI presenter or generated benchmark screenshot.
 
-[▶ Watch/download the real Codex comparison video](assets/ken-comparison.mp4). Vietnamese narration and captions; sensitive footage blurred. Presenter lip sync is sentence-level, not a technical benchmark.
+| Metric | Old rules | KEE |
+|---|---:|---:|
+| Independent tests | 35/35 | 35/35 |
+| Input tokens | 216,160 | 108,931 |
+| Cached input | 174,640 | 94,215 |
+| Output tokens | 1,771 | 1,477 |
+| Total tokens | 217,931 | 110,408 |
+| Wall time | 47.094 s | 39.031 s |
+| Code lines | 86 | 90 |
 
-## Install and use
-Download the ZIP or clone this repository. Copy `skills/ken-evidence-engineering` into the project's supported skill directory (Codex .agents/skills; Claude Code .claude/skills; consult [installation guide](docs/INSTALL.md) for Cursor and others). For plain chat environments paste the [English prompt](skills/ken-evidence-engineering/references/PROMPT.en.md). Ask: “Use ken-evidence-engineering to fix this bug; prove the acceptance criteria with tests and report limitations.” Existing authorization and security rules remain mandatory.
+KEE reduced total tokens by **49.34%** and wall time by **17.12%** in this trial; it did not produce fewer lines. Separate Claude comparison against a summary of Lauren Tan's method: 24/24 each. Separate Dot old/new comparison: 35/35 each. These are limited results, not a guarantee of faster or bug-free work. [Full methodology](docs/BENCHMARK.md).
 
-No automatic installs, infrastructure, network, secrets or operating-system privileges. Skill-format compatibility does not mean runtime testing on every AI has passed.
+## Workflow
 
-Validate locally with `python -B scripts/validate.py`. Read [sources and attribution](docs/SOURCES.md).
+![KEE workflow](assets/workflow.svg)
+
+## Where KEE helps
+
+- Coding: small changes, clear state contracts, idempotency and backwards compatibility.
+- Quality: edge cases, adversarial tests, evidence and regression checks.
+- Work: goal contracts, independent delegation, bounded iteration and accountable handoffs.
+- Efficiency: context budgets and controlled latency/token measurements.
+- Safety: preserve user authority, scope, data and stop controls.
+
+Explore the [16 principles and examples](skills/ken-evidence-engineering/references/PRINCIPLES.md).
+
+## Install
+
+**Standing project rules** (preview first, then opt in):
+```sh
+python scripts/install_rules.py --project "/path/to/your/project" --kind codex --lang en
+python scripts/install_rules.py --project "/path/to/your/project" --kind codex --lang en --apply
+```
+Choose codex, claude, gemini, cursor, or generic. The installer creates or appends a marked block, preserves existing instructions, and backs up existing files. For chat-only AI paste the [English compact prompt](skills/ken-evidence-engineering/references/PROMPT.en.md).
+
+**Agent Skill:** copy the skill folder to your runner's supported location and ask it to use KEE. Read the [installation guide](docs/INSTALL.md) for supported formats and manual fallback. At the start of work, check that your AI has received the instructions. No tool can guarantee that every AI platform loads or obeys a Markdown file.
+
+Run `python -B scripts/validate.py` and `python -B scripts/test_install_rules.py` to verify the package. No admin privileges, network request or paid API needed by KEE. User approval and existing safety rules remain mandatory. Native runtime validation on every AI is not claimed.
+
+Version 0.1.1. Credits and sources: [docs/SOURCES.md](docs/SOURCES.md).

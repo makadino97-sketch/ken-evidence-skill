@@ -1,3 +1,9 @@
+# 0.1.1
+
+- Real screen footage and natural bilingual README.
+- Author: Sơn Văn; alias: Ken.
+- Optional safe Markdown installer and templates; benchmark unchanged.
+
 # 0.1.0
 
 - Independent 16-principle KEE core (tested Vietnamese prompt retained verbatim).

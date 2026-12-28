@@ -16,7 +16,7 @@ check(round(100*(1-(c['input']+c['output'])/(a['input']+a['output'])),2)==49.34,
 check(round(100*(1-c['seconds']/a['seconds']),2)==17.12,'time delta')
 for name in ['hero','workflow','benchmark']: ET.parse(root/f'assets/{name}.svg')
 check(True,'three valid SVG assets')
-check((root/'assets/ken-comparison.mp4').stat().st_size>1_000_000,'video present')
+check((root/'assets/ken-comparison.mp4').stat().st_size>100_000,'video present')
 for readme in ['README.md','README.en.md']:
     t=(root/readme).read_text(encoding='utf-8')
     local=[x for x in re.findall(r'\]\(([^)]+)\)',t) if '://' not in x]

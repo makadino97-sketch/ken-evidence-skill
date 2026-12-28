@@ -37,3 +37,25 @@ Example: “Sửa lỗi giao dịch trùng khi retry. Chỉ sửa file liên qua
 Keep the user's safety, scope, privacy and approval rules. Use the skill for reasoning, not as a replacement for them. Read the compact rules once per work session; consult only the relevant reference. Save an approved local lesson containing task, evidence, scope and expiry/recheck trigger; never save credentials or raw sensitive logs. Remove the skill directory or stop pasting its prompt to uninstall; do not change other files.
 
 Requirements: AI supports either contextual skills or text prompts. Python 3.10+ only for optional package validation. No dependency, fee, API key or subscription is required by the skill itself. AI provider usage limits may still apply.
+
+## Cài làm quy tắc Markdown thường trực / Standing Markdown rules
+
+Run from this repository; use a real existing project path on your own machine. The installer is dry-run unless --apply. It adds or updates only the clearly marked KEE block, creating a uniquely named backup if the target exists. Restore that backup manually if you want to roll back. Do not erase the project's existing security instructions. Never run an installer on a system folder or another person's project.
+
+| Runner | kind | File |
+|---|---|---|
+| Codex | codex | AGENTS.md |
+| Claude Code | claude | CLAUDE.md |
+| Gemini CLI | gemini | GEMINI.md |
+| Cursor | cursor | AGENTS.md (verify the version recognizes it; alternatively use the supported rules directory) |
+| Other AI | generic | KEE-RULES.md (attach or explicitly instruct it to read) |
+
+Example Windows: `py -3.12 scripts/install_rules.py --project "E:\MyProject" --kind codex --lang vi --apply`.
+
+Example macOS/Linux: `python3 scripts/install_rules.py --project "/home/me/project" --kind claude --lang en --apply`.
+
+Manual alternative: open the appropriate template in templates/ and copy the marked block to your existing rules file. For a clean project you can copy the file as the named target. For an AI web chat, paste the appropriate prompt into Custom Instructions/Project instructions if supported, or into the chat itself. These paths serve only as guidance; different products and versions load instructions differently.
+
+**Verify activation:** Start a fresh task (or reopen the project) and ask: “Which KEE principles are relevant? State the goal, evidence level, STOP scope, and retry limit and show where you obtained the rules.” If it cannot explain, attach the file or paste the compact prompt. This is a check of receipt, not proof the AI will obey every instruction. Use independent acceptance tests to check behavior.
+
+To uninstall, restore the backup or remove only the marked block after review. Do not automatically change system-wide instructions or copy the old private rules. Always preserve security, permissions and owner approval.
