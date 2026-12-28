@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-28",
+  "claude": {
+    "A": 24,
+    "B": 24,
+    "total": 24
+  },
+  "dot": {
+    "A": 35,
+    "B": 35,
+    "total": 35
+  },
+  "codex": {
+    "A": {
+      "passed": 35,
+      "input": 216160,
+      "cached": 174640,
+      "output": 1771,
+      "seconds": 47.094,
+      "lines": 86,
+      "source_bytes": 2894,
+      "rules_bytes": 33877
+    },
+    "B": {
+      "passed": 35,
+      "input": 108931,
+      "cached": 94215,
+      "output": 1477,
+      "seconds": 39.031,
+      "lines": 90,
+      "source_bytes": 2982,
+      "rules_bytes": 635
+    },
+    "trials_per_arm": 1
+  }
+}
