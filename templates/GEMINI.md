@@ -1,6 +1,6 @@
 <!-- KEE:BEGIN -->
 ## Ken Evidence Engineering (KEE)
-Tác giả: Sơn Văn; biệt danh: Ken.
+Tác giả: Xuân Văn; biệt danh: Ken.
 
 Đọc đủ 16 nguyên tắc dưới đây khi bắt đầu mỗi nhiệm vụ liên quan. Áp dụng theo phạm vi, chứng minh bằng test và báo rõ giới hạn. Nếu không đọc được nội dung, báo người dùng; không nhận là đã áp dụng. Không ghi đè quyền hạn, STOP, bảo mật hay phê duyệt đang có.
 

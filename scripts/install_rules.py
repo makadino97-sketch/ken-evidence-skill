@@ -15,9 +15,9 @@ def make_block(lang):
     ref = ROOT / "skills/ken-evidence-engineering/references" / ("PROMPT.md" if lang == "vi" else "PROMPT.en.md")
     core = ref.read_text(encoding="utf-8").strip()
     if lang == "vi":
-        head = "## Ken Evidence Engineering (KEE)\nTác giả: Sơn Văn; biệt danh: Ken.\n\nĐọc đủ 16 nguyên tắc dưới đây khi bắt đầu mỗi nhiệm vụ liên quan. Áp dụng theo phạm vi, chứng minh bằng test và báo rõ giới hạn. Nếu không đọc được nội dung, báo người dùng; không nhận là đã áp dụng. Không ghi đè quyền hạn, STOP, bảo mật hay phê duyệt đang có."
+        head = "## Ken Evidence Engineering (KEE)\nTác giả: Xuân Văn; biệt danh: Ken.\n\nĐọc đủ 16 nguyên tắc dưới đây khi bắt đầu mỗi nhiệm vụ liên quan. Áp dụng theo phạm vi, chứng minh bằng test và báo rõ giới hạn. Nếu không đọc được nội dung, báo người dùng; không nhận là đã áp dụng. Không ghi đè quyền hạn, STOP, bảo mật hay phê duyệt đang có."
     else:
-        head = "## Ken Evidence Engineering (KEE)\nAuthor: Sơn Văn; alias: Ken.\n\nRead all 16 principles below at the start of each relevant task. Apply them within the authorized scope, verify with checks and state limitations. If you cannot read them, tell the user; do not claim activation. Never override existing authority, STOP, security or approvals."
+        head = "## Ken Evidence Engineering (KEE)\nAuthor: Xuân Văn; alias: Ken.\n\nRead all 16 principles below at the start of each relevant task. Apply them within the authorized scope, verify with checks and state limitations. If you cannot read them, tell the user; do not claim activation. Never override existing authority, STOP, security or approvals."
     return START + "\n" + head + "\n\n" + core + "\n" + END + "\n"
 
 def merge(old, block):

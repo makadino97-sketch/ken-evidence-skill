@@ -1,13 +1,17 @@
 # Ken Evidence Engineering (KEE)
 
 **Tác giả:** Xuân Văn  
-**Biệt danh:** Ken
+**Biệt danh:** Ken · [Hồ sơ tác giả](AUTHORS.md)
 
 [English](README.en.md) · [Cài đặt](docs/INSTALL.md) · [16 nguyên tắc](skills/ken-evidence-engineering/references/PRINCIPLES.md) · [Kết quả kiểm thử](docs/BENCHMARK.md)
 
 Tôi xây dựng KEE để AI làm việc có mục tiêu rõ ràng, không vòng lặp sửa lỗi vô tận, không thêm mã thừa và không báo hoàn thành khi chưa có bằng chứng. Bộ quy tắc gồm 16 nguyên tắc, dùng cho lập trình, nghiên cứu, kiểm thử, tự động hóa và phối hợp nhiều AI.
 
 KEE không phải một mô hình AI mới. Nó là cách hướng dẫn AI làm việc. Bạn có thể cài như Agent Skill hoặc dùng làm quy tắc Markdown thường trực của dự án.
+
+![Không gian lập trình minh họa](assets/workspace.jpg)
+
+*Ảnh minh họa tạo cho tài liệu; số liệu thực nghiệm ở bên dưới.*
 
 ## Kết quả từ bài kiểm thử thật
 
@@ -33,6 +37,10 @@ Lượt này KEE giảm **49,34% tổng token** và **17,12% thời gian**, như
 
 ![Sơ đồ quy trình KEE](assets/workflow.svg)
 
+![Rà soát code và đối chiếu thay đổi](assets/review.jpg)
+
+*Ảnh minh họa cho việc rà soát thay đổi, không phải ảnh kiểm thử.*
+
 ## Bộ quy tắc làm được gì?
 
 | Nhóm | Mục tiêu thực tế |
@@ -47,6 +55,8 @@ Lượt này KEE giảm **49,34% tổng token** và **17,12% thời gian**, như
 Đọc [16 nguyên tắc chi tiết song ngữ](skills/ken-evidence-engineering/references/PRINCIPLES.md) để xem từng quy tắc, ý nghĩa và ví dụ cụ thể.
 
 ## Bắt đầu
+
+![Sơ đồ cài đặt và kiểm tra kích hoạt KEE](assets/install-flow.svg)
 
 **Cách 1 — dùng lâu dài làm quy tắc dự án.** Tải repository. Chạy lệnh xem trước, chỉ cài khi bạn đồng ý:
 

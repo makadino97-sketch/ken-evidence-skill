@@ -1,13 +1,17 @@
 # Ken Evidence Engineering (KEE)
 
 **Author:** Xuân Văn  
-**Alias:** Ken
+**Alias:** Ken · [Author record](AUTHORS.md)
 
 [Tiếng Việt](README.md) · [Install](docs/INSTALL.md) · [16 principles](skills/ken-evidence-engineering/references/PRINCIPLES.md) · [Benchmark](docs/BENCHMARK.md)
 
 KEE was created to help AI agents stay focused on an actual task, change only what matters, avoid endless retries and demonstrate what really works. The 16 principles cover coding, research, testing, automation and coordination.
 
 KEE is not a model. It is a method for guiding an AI. Install it as an Agent Skill or make it part of your project's standing Markdown instructions.
+
+![Illustrative development workspace](assets/workspace.jpg)
+
+*Created illustration, not benchmark evidence.*
 
 ## Evidence, not promises
 
@@ -31,7 +35,11 @@ KEE reduced total tokens by **49.34%** and wall time by **17.12%** in this trial
 
 ## Workflow
 
-![KEE workflow](assets/workflow.svg)
+![KEE workflow](assets/workflow.en.svg)
+
+![Illustrative code review](assets/review.jpg)
+
+*Illustrative image, not a test screenshot.*
 
 ## Where KEE helps
 
@@ -44,6 +52,8 @@ KEE reduced total tokens by **49.34%** and wall time by **17.12%** in this trial
 Explore the [16 principles and examples](skills/ken-evidence-engineering/references/PRINCIPLES.md).
 
 ## Install
+
+![KEE installation and activation flow](assets/install-flow.svg)
 
 **Standing project rules** (preview first, then opt in):
 ```sh

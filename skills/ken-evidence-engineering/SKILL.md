@@ -2,7 +2,7 @@
 name: ken-evidence-engineering
 description: Evidence-driven engineering from Ken. Use for debugging, coding, reviews, CI, multi-agent coordination, performance comparisons, safe iteration, and verifiable handoffs.
 metadata:
-  author: Sơn Văn (Ken)
+  author: Xuân Văn (Ken)
   version: "0.1.1"
 ---
 

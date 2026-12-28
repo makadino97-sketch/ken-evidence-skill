@@ -1,6 +1,6 @@
 <!-- KEE:BEGIN -->
 ## Ken Evidence Engineering (KEE)
-Author: Sơn Văn; alias: Ken.
+Author: Xuân Văn; alias: Ken.
 
 Read all 16 principles below at the start of each relevant task. Apply them within the authorized scope, verify with checks and state limitations. If you cannot read them, tell the user; do not claim activation. Never override existing authority, STOP, security or approvals.
 

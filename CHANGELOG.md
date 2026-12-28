@@ -1,7 +1,7 @@
 # 0.1.1
 
 - Real screen footage and natural bilingual README.
-- Author: Sơn Văn; alias: Ken.
+- Author: Xuân Văn; alias: Ken.
 - Optional safe Markdown installer and templates; benchmark unchanged.
 
 # 0.1.0
