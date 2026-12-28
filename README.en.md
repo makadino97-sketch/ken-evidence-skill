@@ -1,6 +1,6 @@
 # Ken Evidence Engineering (KEE)
 
-**Author:** Sơn Văn  
+**Author:** Xuân Văn  
 **Alias:** Ken
 
 [Tiếng Việt](README.md) · [Install](docs/INSTALL.md) · [16 principles](skills/ken-evidence-engineering/references/PRINCIPLES.md) · [Benchmark](docs/BENCHMARK.md)
